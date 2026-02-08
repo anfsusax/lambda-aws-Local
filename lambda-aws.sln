@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11415.280 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lambda-aws-treinamento", "lambda-aws-treinamento\lambda-aws-treinamento.csproj", "{5AF9A93C-46BD-33C2-44C0-5EF1BC349520}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaTest", "LambdaTest\LambdaTest.csproj", "{A4DFEAB3-6276-4405-9040-1FE4104F82A4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5AF9A93C-46BD-33C2-44C0-5EF1BC349520}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AF9A93C-46BD-33C2-44C0-5EF1BC349520}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AF9A93C-46BD-33C2-44C0-5EF1BC349520}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AF9A93C-46BD-33C2-44C0-5EF1BC349520}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4DFEAB3-6276-4405-9040-1FE4104F82A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4DFEAB3-6276-4405-9040-1FE4104F82A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4DFEAB3-6276-4405-9040-1FE4104F82A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4DFEAB3-6276-4405-9040-1FE4104F82A4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {51DA4E14-8809-46FE-B8B4-4B8733920C3C}
+	EndGlobalSection
+EndGlobal
